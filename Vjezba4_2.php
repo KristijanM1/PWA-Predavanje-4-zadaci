@@ -7,7 +7,7 @@ function ducan($stanje = "otvoren"){
 $dan = date("D"); 
 $sati = (int)date("H");
 
-echo "Trenutacno je " . date("l, H:i") . "<br>";
+echo "Trenutno je " . date("l, H:i") . "<br>";
 
 if ($dan == "Sun") {
     ducan("zatvoren jer je nedjelja");
